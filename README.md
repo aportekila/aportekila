@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi there 👋, my name is Abdullah Akgül
+
+## 🙋‍♂️ About me
+![profile view count](https://komarev.com/ghpvc/?username=aportekila)
+
+I'm from Turkey 🇹🇷. I enjoy spending time with computers 💻 — whether it’s coding, training models, or just tinkering around. Python 🐍 is my go-to, and I love working with AI and PyTorch 🤖.
+
+Outside of coding, you’ll find me walking in nature 🌿, battling it out in EA FC ⚽ or Valorant 🎮, laughing at sitcoms 📺, or keeping up with football 🏆.
+
 
 <!--
 **aportekila/aportekila** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
